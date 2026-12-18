@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ☕ You're Coffee
+# ☕ LanCoffe
 
 ### Coffee • Technology • Connection
 
