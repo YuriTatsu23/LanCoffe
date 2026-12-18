@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Cabecalho {
+    display: flex;
+    justify-content: center;
+    background-color: #3b2417;
+    gap: 30px;
+}
+
+.botaologin{
+    display: inline-block;
+    padding: 12px 35px;
+    text-decoration: none;
+
+    border: none;
+    border-radius: 30px; /* Deixa arredondado */
+
+    background-color: #ffffff;
+    color: black;
+
+    font-size: 10px; /* Altere o tamanho da fonte do botão aqui */
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botaologin:hover{
+    background-color: #ffffff;
+    transform: scale(1.05);
+}
+
+.botaologin p{
+    margin: 0;
+}
+
+.menu li {
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.menu li a{
+    padding: 15px;
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.Logo a{
+    text-decoration: none;
+    color: aliceblue;
+    justify-content: center;
+    
+    display: inline-block;
+    padding: 16px;
+}
+
+.barra_de_menu{
+    width: 50px;
+    height: auto;
+}
+
+.textos{
+    width: 100%;
+}
+
+.Logo img{
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+}
+
+.coluna{
+    width: 100vw;
+}
+
+.img_banner{
+    width: 100%;
+    height: auto;
+    display:block
+}
+
+.quem-somos{
+    width: 100%;
+    text-align: center;
+    font-size: 60px;
+    color: #3b2417;
+    padding: 40px 0;
+}   
+
+/* Conteúdo */
+.conteudo1{
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Espaço entre a imagem e o texto */
+    margin: 50px;
+}
+
+/* Imagem */
+.conteudo1 img{
+    width: 650px;      /* Altere o tamanho da imagem aqui */
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Área do texto e botão */
+.texto1{
+    font-size: 20px;
+    line-height: 1.7;
+    text-align: justify;
+    margin: 0;
+}
+
+/* Botão */
+.sabermais1{
+    display: block;
+    margin: 25px auto 0; /* Centraliza o botão */
+    padding: 12px 35px;
+
+    border: none;
+    border-radius: 30px; /* Deixa arredondado */
+
+    background-color: #8B4513;
+    color: white;
+
+    font-size: 18px; /* Altere o tamanho da fonte do botão aqui */
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.sabermais1:hover{
+    background-color: #6f3510;
+    transform: scale(1.05);
+}
+
+.sabermais1 p{
+    margin: 0;
+}
+
+.texto1 {
+    max-width: 500px;
+    
+}
+
+
+.novidades{
+    width: 100%;
+    text-align: center;
+    font-size: 60px;
+    color: #3b2417;
+    padding: 40px 0;
+}   
+
+.carrossel {
+    width: 80%;
+    max-width: 800px;
+    height: 1041px;
+    margin: 736px auto;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .slides {
+    display: flex;
+    width: 400%; /* Se forem 3 imagens + a repetição, ajuste para 400% */
+    height: 100%;
+    animation: slideAnimation 12s infinite ease-in-out;
+  }
+  
+  .slides img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* Animação que empurra as imagens para a esquerda */
+  @keyframes slideAnimation {
+    0%   { transform: translateX(0); } /* Imagem 1 */
+    25%  { transform: translateX(0); } 
+    33%  { transform: translateX(-100%); } /* Imagem 2 */
+    58%  { transform: translateX(-100%); }
+    66%  { transform: translateX(-200%); } /* Imagem 3 */
+    91%  { transform: translateX(-200%); }
+    100% { transform: translateX(-300%); } /* Volta para a cópia da Imagem 1 */
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
